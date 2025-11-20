@@ -19,6 +19,7 @@ public class Cliente
     public string? TelefonoSecundario { get; set; }
     public String? Email  { get; set; }
     [Required(ErrorMessage = "El campo Direccion es obigatorio")]
+
     public string Direccion { get; set; }
 
 }
